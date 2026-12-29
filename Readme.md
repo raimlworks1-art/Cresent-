@@ -9,7 +9,7 @@ Cresent is a black and white Roblox UI library for PC and mobile, with a moon lo
 Run this first. The sections below use `Window` and `Tab` from it.
 
 ```lua
-local Cresent = loadstring(game:HttpGet("https://raw.githubusercontent.com/ifrietz/Cresent/refs/heads/main/cres.lua"))()
+local Cresent = loadstring(game:HttpGet("https://raw.githubusercontent.com/ifrietz/Cresent/refs/heads/main/cres.lua)"))()
 
 local Window = Cresent:CreateWindow({
 	Title = "Cresent",
